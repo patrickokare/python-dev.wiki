@@ -4,14 +4,6 @@ This repository is dedicated to learning and mastering Python for real-world sof
 
 ---
 
-## 🚀 Project Goals
-
-- ✅ Master all core Python concepts within 1 year
-- ✅ Build a strong portfolio of Python-based projects
-- ✅ Land a top tech job by 2026
-
----
-
 ## 📚 Learning Tracks
 
 ### 1. Beginner Python
@@ -35,15 +27,6 @@ This repository is dedicated to learning and mastering Python for real-world sof
 - Mini Challenges
 - Real-world Projects (e.g., Data Pipelines, APIs)
 - Interview Coding Questions
-
----
-
-## 🧠 Tips for Success
-
-- Code daily for at least 1 hour.
-- Break projects into milestones.
-- Keep track of bugs and how you fixed them (add them here in the wiki).
-- Use GitHub Issues for questions/tasks.
 
 ---
 
